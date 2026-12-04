@@ -1,0 +1,4 @@
+# For rustup users. Keep in step with the Rust version in flake.lock.
+[toolchain]
+channel = "1.99.1"
+components = ["clippy", "rustfmt"]
